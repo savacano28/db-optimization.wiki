@@ -5,7 +5,7 @@ Here we find our strategies used to improve the perfomance of some basic queries
 
 The structure for the proyect is :  
 * [E-R Model](E-R-Model)  
-* Queries  
+* [Queries](Queries) 
 * Optimization with Index  
 * Optimization with Materialized Views 
 
