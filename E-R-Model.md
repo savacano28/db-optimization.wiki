@@ -6,6 +6,6 @@ We have generated this image with sql-developer :
 
 
 
-Bibliographie : 
+Refs : 
 [1]https://www.brentozar.com/archive/2015/10/how-to-download-the-stack-overflow-database-via-bittorrent/
 
