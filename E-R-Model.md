@@ -1,7 +1,7 @@
 E-R Model
 
-Here we have our entity-relationship model. The dump wad downloades from [1].
-We have generated this image with sql-developer :   
+Here we have our entity-relationship model. The dump wad downloades from [1].  
+We have generated this image with sql-developer :     
 **File → Data Modeler → Import → Data Dictionary**
 
 
