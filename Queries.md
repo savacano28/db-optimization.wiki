@@ -75,16 +75,14 @@ group by parentid
 having count(id) > 1  
 order by count(id) desc     
 
-7. Usagers qui participent plus dans les posts  
-select users.id,     count(posts.id) as answers,  
-    cast(avg(cast(score as float)) as numeric(6,2)) as average_answer_scor  
-from     posts  
-  inner join  
-    users on users.id = owneruserid  
-where     posttypeid = 2  
-group by    users.id, displayname  
-having    count(posts.id) > 10  
-order by    average_answer_scor desc     
+7. Usagers qui participent plus dans les posts    
+select users.id,     count(posts.id) as answers, cast(avg(cast(score as float)) as numeric(6,2)) as average_answer_scor    
+from  posts    
+inner join users on users.id = owneruserid    
+where     posttypeid = 2    
+group by    users.id, displayname    
+having    count(posts.id) > 10    
+order by    average_answer_scor desc       
 
 Refs : 
 [1] https://meta.stackoverflow.com/
