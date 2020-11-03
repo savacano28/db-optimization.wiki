@@ -1,0 +1,3 @@
+... And I don't know oh where I'm going.
+I just want to be left alone.
+Well, when this train ends I'll try again ...
