@@ -75,7 +75,7 @@ group by parentid
 having count(id) > 1  
 order by count(id) desc     
 
-7. Usagers qui participent plus dans les posts    
+7. **Usagers qui participent plus dans les posts  **  
 select users.id,     count(posts.id) as answers, cast(avg(cast(score as float)) as numeric(6,2)) as average_answer_scor    
 from  posts    
 inner join users on users.id = owneruserid    
