@@ -1,7 +1,7 @@
 # **Welcome to the DB-optimization wiki!**
 
 Hi everyone!  
-Here we find our strategies used to improve the perfomance of some basic queries on oracle. We have worked with a dump of stackOverFlow (just a 1GB and from 2010 (maybe pretty old for us?)). 
+Here we find our strategies used to improve the perfomance of some basic queries on oracle. We have worked with a dump of stackOverFlow (just a 1GB and from 2010 (maybe a little old for us?)). 
 
 The structure for the proyect is :  
 * [E-R Model](E-R-Model)  
