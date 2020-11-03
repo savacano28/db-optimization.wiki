@@ -8,7 +8,7 @@ The structure for the proyect is :
 * [Queries](Queries)   
 * [Optimization with Index](Indexs)  
 * [Optimization with Materialized Views](MViews)   
-* [SQL Instructions](SQL Instructions) 
+* [SQL Instructions](SQL-Instructions) 
 
 For more information you can write me to savacano_28@live.com
 
