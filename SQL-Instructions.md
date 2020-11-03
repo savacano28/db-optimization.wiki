@@ -1,4 +1,5 @@
-SQL instruction:  
+SQL instruction:   
+[sql file](https://github.com/savacano28/DB-optimization/blob/main/instructions.sql)
 
 >--select count(*) from posts  
 --select count(*) from comments  
