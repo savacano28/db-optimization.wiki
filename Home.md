@@ -7,7 +7,8 @@ The structure for the proyect is :
 * [E-R Model](E-R-Model)  
 * [Queries](Queries)   
 * [Optimization with Index](Indexs)  
-* [Optimization with Materialized Views](MViews)  
+* [Optimization with Materialized Views](MViews)   
+* [SQL Instructions](SQL Instructions) 
 
 For more information you can write me to savacano_28@live.com
 
