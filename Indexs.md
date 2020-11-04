@@ -1,4 +1,4 @@
-**Stratégies d’optimisation de requêtes**
+# **Query optimization strategies**
 
 **Index**: Le choix d’un type d’index bien soit bitmap ou b-tree est liée à la cardinalité. Dans le cas de low-cardinality columns nous avons utilisé bitmap et dans le cas de high-cardinality nous avons utilisé b-tree.   ****
 
@@ -48,3 +48,7 @@ create index idx_posts_len_body on posts(length(body))
 **q7.** Cette requête profite déjà des index avant construits.
 
 ![7](https://github.com/savacano28/DB-optimization/blob/main/autotrace_results/7.PNG)
+
+# Commands to create/ show/ update views
+
+![c1](https://github.com/savacano28/DB-optimization/blob/main/autotrace_results/c1.PNG)
