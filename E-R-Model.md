@@ -1,12 +1,12 @@
 E-R Model
 
-Here we have our entity-relationship model. The dump wad downloades from [1].  
+Here we have our entity-relationship model. The dump was downloaded from [1].  
 We have generated this image with sql-developer :     
 **File → Data Modeler → Import → Data Dictionary**  
 
 ![erm](https://github.com/savacano28/DB-optimization/blob/main/sof_bd.PNG)  
 
-Tables size :   
+Size of tables :   
 ![sizes](https://github.com/savacano28/DB-optimization/blob/main/size.PNG)  
   
 Refs :   
